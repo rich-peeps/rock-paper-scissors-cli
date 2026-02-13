@@ -1,0 +1,13 @@
+{
+  "name": "rock-paper-scissors-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "rockpaperscissors": "./bin/index.js"
+  },
+  "dependencies": {
+    "chalk": "^5.0.0",
+    "@inquirer/prompts": "^5.0.0",
+    "commander": "^12.0.0"
+  }
+}
